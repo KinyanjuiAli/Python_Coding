@@ -1,6 +1,66 @@
 # Python Coding Journey
 
-Welcome to my Python development repository! This space tracks my progress as I learn coding fundamentals and build automation scripts.
+This repository documents my practical journey in learning and applying Python. It contains chapter exercises, experiments, and projects as I develop my programming and data-related skills.
 
-## Directory Structure
-- `automate-the-boring-stuff/`: Practice projects and exercises from the "Automate the Boring Stuff with Python" course book.
+My main areas of focus are Python automation, data analysis, and web data extraction.
+
+## Learning Tracks
+
+### 1. Automate the Boring Stuff with Python
+
+**Author:** Al Sweigart
+
+Practical Python programming, automation, file handling, regular expressions, debugging, and introductory web scraping.
+
+### 2. Python for Data Analysis
+
+**Author:** Wes McKinney
+
+Developing practical skills in NumPy, pandas, data cleaning, data manipulation, exploratory data analysis, visualization, and time-series analysis.
+
+### 3. Web Scraping with Python (Third Edition)
+
+**Author:** Ryan Mitchell
+
+Learning how to retrieve, extract, process, and store information from the web using Python. Topics include HTTP, HTML parsing, web crawling, APIs, Scrapy, and responsible scraping practices.
+
+## Repository Organization
+
+```text
+Python_Coding/
+│
+├── automate-the-boring-stuff/
+│
+├── python-for-data-analysis/    # To be added
+│
+├── web-scraping-with-python/    # To be added
+│
+└── resources/                   # To be added
+```
+
+## Project Approach
+
+My learning process follows a practical approach:
+
+1. Study a concept.
+2. Practise it through exercises.
+3. Apply it to an independent problem.
+4. Document the process and findings.
+5. Review and improve the work.
+
+Projects involving data analysis will focus on real-world datasets, particularly those relevant to economics and related fields.
+
+## Tools and Technologies
+
+- Python
+- Git and GitHub
+- NumPy
+- pandas
+- Matplotlib
+- PostgreSQL and SQL where required by integrated projects
+
+Additional libraries and tools will be introduced as the projects develop.
+
+## Note
+
+This is a continuous learning repository. Code and projects may be revised as my understanding improves.
