@@ -1,6 +1,6 @@
 # Python Coding Journey
 
-This repository documents my practical journey in learning and applying Python. It contains chapter exercises, experiments, and projects as I develop my programming and data-related skills.
+This repository documents my practical journey in learning and applying Python. It contains programming exercises, experiments, and independent projects as I develop my programming and data-related skills.
 
 My main areas of focus are Python automation, data analysis, and web data extraction.
 
@@ -30,13 +30,26 @@ Learning how to retrieve, extract, process, and store information from the web u
 Python_Coding/
 │
 ├── automate-the-boring-stuff/
+│   ├── chapter-03/
+│   └── chapter-04/
 │
-├── python-for-data-analysis/    # To be added
+├── python-for-data-analysis/
+│   ├── exercises/
+│   ├── notebooks/
+│   ├── projects/
+│   └── README.md
 │
-├── web-scraping-with-python/    # To be added
+├── web-scraping-with-python/
+│   ├── exercises/
+│   ├── mini-projects/
+│   ├── projects/
+│   └── README.md
 │
-└── resources/                   # To be added
+├── README.md
+└── .gitignore
+
 ```
+
 
 ## Project Approach
 
@@ -45,10 +58,10 @@ My learning process follows a practical approach:
 1. Study a concept.
 2. Practise it through exercises.
 3. Apply it to an independent problem.
-4. Document the process and findings.
-5. Review and improve the work.
+4. Work with real-world datasets where appropriate.
+5. Document findings and improve the work.
 
-Projects involving data analysis will focus on real-world datasets, particularly those relevant to economics and related fields.
+Projects involving data analysis will focus on real-world problems, particularly those relevant to economics and Kenya.
 
 ## Tools and Technologies
 
@@ -57,6 +70,8 @@ Projects involving data analysis will focus on real-world datasets, particularly
 - NumPy
 - pandas
 - Matplotlib
+- BeautifulSoup
+- Scrapy
 - PostgreSQL and SQL where required by integrated projects
 
 Additional libraries and tools will be introduced as the projects develop.
