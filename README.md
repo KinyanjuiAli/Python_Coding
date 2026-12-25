@@ -10,7 +10,7 @@ My main areas of focus are Python automation, data analysis, and web data extrac
 
 **Author:** Al Sweigart
 
-Practical Python programming, automation, file handling, regular expressions, debugging, and introductory web scraping.
+Developing practical Python programming skills, covering functions, data structures, string manipulation, regular expressions, file handling, file organisation, debugging, and automation.
 
 ### 2. Python for Data Analysis
 
@@ -30,8 +30,21 @@ Learning how to retrieve, extract, process, and store information from the web u
 Python_Coding/
 │
 ├── automate-the-boring-stuff/
-│   ├── chapter-03/
-│   └── chapter-04/
+│   ├── part-01-python-fundamentals/
+│   │   ├── functions/
+│   │   ├── lists/
+│   │   ├── dictionaries-and-structuring-data/
+│   │   ├── manipulating-strings/
+│   │   └── notes.md
+│   │
+│   ├── part-02-automation/
+│   │   ├── regular-expressions/
+│   │   ├── reading-and-writing-files/
+│   │   ├── organizing-files/
+│   │   ├── debugging/
+│   │   └── notes.md
+│   │
+│   └── README.md
 │
 ├── python-for-data-analysis/
 │   ├── exercises/
@@ -47,35 +60,3 @@ Python_Coding/
 │
 ├── README.md
 └── .gitignore
-
-```
-
-
-## Project Approach
-
-My learning process follows a practical approach:
-
-1. Study a concept.
-2. Practise it through exercises.
-3. Apply it to an independent problem.
-4. Work with real-world datasets where appropriate.
-5. Document findings and improve the work.
-
-Projects involving data analysis will focus on real-world problems, particularly those relevant to economics and Kenya.
-
-## Tools and Technologies
-
-- Python
-- Git and GitHub
-- NumPy
-- pandas
-- Matplotlib
-- BeautifulSoup
-- Scrapy
-- PostgreSQL and SQL where required by integrated projects
-
-Additional libraries and tools will be introduced as the projects develop.
-
-## Note
-
-This is a continuous learning repository. Code and projects may be revised as my understanding improves.
